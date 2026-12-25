@@ -1,0 +1,1 @@
+Defines a SQL view over email header storage tables that computes dead tuple ratios and exports sorted CSV rows for quiet psql runs.
