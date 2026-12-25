@@ -1,0 +1,9 @@
+# local ignores - birch-bee-rover
+*.db
+*.sqlite
+build/
+.vscode/
+.env.local
+.cache/
+Thumbs.db
+.pytest_cache/
